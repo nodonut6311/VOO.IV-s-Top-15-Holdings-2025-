@@ -1,4 +1,4 @@
-# VOO.IV-s-Top-15-Holdings-2025-
+# VOO.IV's-Top-15-Holdings-2025-
 
 Repository for exploring the top 15 holdings of the Vanguard S&P 500 ETF (VOO) and visualising their return correlations using Pearson’s method. This serves as a simple starting point for understanding correlation structure in equity portfolios.
 
